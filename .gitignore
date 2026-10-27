@@ -29,3 +29,6 @@
 # LaTeX build directory (if using -output-directory)
 build/
 out/
+
+# Role-specific cover letters (only the generic one is versioned)
+cover-letter/cover_letter_*
